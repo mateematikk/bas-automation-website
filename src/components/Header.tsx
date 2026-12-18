@@ -67,7 +67,6 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link href="/ru/uslugi" hrefLang="ru" lang="ru" className="rounded-lg px-2 py-2 text-sm font-semibold text-muted hover:text-accent" aria-label="Услуги на русском языке">RU</Link>
           <div className="hidden sm:block">
             <Button href="/#contacts" size="md">Отримати консультацію</Button>
           </div>

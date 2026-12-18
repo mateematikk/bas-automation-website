@@ -1,6 +1,6 @@
 # BAS Expert
 
-Корпоративный сайт компании по автоматизации бизнеса на BAS, разработке ИИ-агентов и интеграциям. Основной контент на украинском, страница услуг на русском доступна по `/ru/uslugi`.
+Корпоративный сайт компании по автоматизации бизнеса на BAS, программированию 1С и интеграциям. Сайт на украинском языке.
 
 ## Запуск и проверка
 
@@ -59,11 +59,9 @@ npm start
 - `/`
 - `/services/bas-automation`
 - `/services/programmist-1c`
-- `/services/ai-agents`
 - `/services/integrations`
-- `/ru/uslugi`
 
-Для страниц заданы уникальные title, description и canonical после настройки домена. Добавлены Organization и Service JSON-LD, Open Graph, изображение превью, robots.txt и sitemap.xml. Русский текст размечен `lang="ru"`, основная оболочка сайта остается украинской.
+Для страниц заданы уникальные title, description и canonical после настройки домена. Добавлены Organization и Service JSON-LD, Open Graph, изображение превью, robots.txt и sitemap.xml.
 
 После публикации укажите рабочий домен, проверьте доступность HTTPS, подтвердите сайт в [Google Search Console](https://search.google.com/search-console) и отправьте `https://ваш-домен/sitemap.xml`. Для подтверждения через метатег используйте `GOOGLE_SITE_VERIFICATION`. Отслеживайте индексирование страниц в Search Console. [Руководство Google по SEO](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
 

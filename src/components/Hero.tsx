@@ -13,12 +13,11 @@ export function Hero() {
             BAS Expert · Автоматизація для вашої компанії
           </p>
           <h1 className="font-display text-3xl font-semibold tracking-tight text-navy sm:text-4xl lg:text-5xl lg:leading-[1.12]">
-            Автоматизація бізнесу на BAS.{" "}
-            <span className="mt-2 block text-accent">ШІ-агенти для щоденних задач.</span>
+            Автоматизація бізнесу на <span className="text-accent">BAS</span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            BAS Expert впроваджує та налаштовує облікові системи, розробляє
-            ШІ-агентів і з’єднує BAS з CRM, сайтами та сервісами вашого бізнесу.
+            Впроваджуємо та налаштовуємо облікові системи, доопрацьовуємо 1С і BAS
+            та інтегруємо їх із CRM, сайтами й іншими сервісами.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <Button href="#contacts" size="lg">

@@ -2,7 +2,7 @@ const nodes = [
   { label: "CRM", x: 16, y: 20 },
   { label: "Нова пошта", x: 84, y: 18 },
   { label: "M.E.Doc", x: 14, y: 50 },
-  { label: "ШІ-агенти", x: 86, y: 48 },
+  { label: "Telegram", x: 86, y: 48 },
   { label: "Маркетплейси", x: 24, y: 78 },
   { label: "Сайт", x: 78, y: 76 },
 ] as const;
@@ -11,7 +11,7 @@ export function HeroDiagram() {
   return (
     <div
       className="relative mx-auto aspect-[4/5] w-full max-w-[460px] overflow-hidden rounded-[1.75rem] border border-border bg-white p-3 shadow-xl shadow-slate-900/5 sm:aspect-square sm:p-6"
-      aria-label="BAS Expert об’єднує BAS, ШІ-агентів, CRM, сайт, Нову пошту, M.E.Doc і маркетплейси"
+      aria-label="BAS Expert інтегрує BAS із CRM, Новою поштою, M.E.Doc, Telegram, маркетплейсами й сайтами"
       role="img"
     >
       <div className="absolute inset-0 bg-grid opacity-40" aria-hidden />
@@ -69,7 +69,7 @@ export function HeroDiagram() {
       ))}
 
       <div className="absolute right-3 bottom-3 left-3 rounded-xl border border-border/80 bg-white/95 px-3 py-2 text-center text-[11px] text-muted backdrop-blur-sm sm:text-xs">
-        BAS + ШІ + інтеграції в єдиному процесі
+        Обмін даними між BAS і сервісами
       </div>
     </div>
   );

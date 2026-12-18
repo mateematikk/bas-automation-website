@@ -9,7 +9,7 @@ const onest = localFont({ src: "./fonts/Onest.ttf", variable: "--font-onest", di
 
 export const metadata: Metadata = {
   metadataBase: siteConfig.url ? new URL(siteConfig.url) : undefined,
-  title: { default: "BAS Expert — автоматизація бізнесу на BAS та ШІ-агенти", template: "%s | BAS Expert" },
+  title: { default: "BAS Expert — автоматизація бізнесу на BAS", template: "%s | BAS Expert" },
   description: siteConfig.description,
   authors: [{ name: siteConfig.name }],
   creator: siteConfig.name,

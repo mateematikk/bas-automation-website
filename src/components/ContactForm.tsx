@@ -71,7 +71,7 @@ export function ContactForm() {
             <Field label="Назва компанії" name="company" maxLength={160} autoComplete="organization" className="sm:col-span-2" />
             <div className="sm:col-span-2">
               <label htmlFor="contact-message" className="mb-1.5 block text-sm font-medium text-graphite">Опишіть задачу <span className="text-accent">*</span></label>
-              <textarea id="contact-message" name="message" required minLength={5} maxLength={2000} rows={5} className={inputClass} placeholder="Наприклад, інтегрувати BAS з інтернет-магазином або створити ШІ-агента…" />
+              <textarea id="contact-message" name="message" required minLength={5} maxLength={2000} rows={5} className={inputClass} placeholder="Наприклад, інтегрувати BAS з інтернет-магазином…" />
             </div>
           </div>
           <div className="hidden" aria-hidden="true">

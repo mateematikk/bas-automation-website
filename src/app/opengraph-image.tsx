@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "BAS Expert — автоматизація бізнесу, ШІ-агенти та інтеграції";
+export const alt = "BAS Expert — автоматизація бізнесу на BAS та інтеграції";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -13,7 +13,7 @@ export default function OpenGraphImage() {
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
         <div style={{ fontSize: 62, fontWeight: 700 }}>Business automation</div>
-        <div style={{ fontSize: 38, color: "#7dd3fc" }}>BAS · AI agents · Integrations</div>
+        <div style={{ fontSize: 38, color: "#7dd3fc" }}>BAS · Integrations</div>
       </div>
       <div style={{ width: "100%", height: "4px", background: "#0369a1" }} />
     </div>, size,

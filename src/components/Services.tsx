@@ -5,7 +5,6 @@ import {
   Server,
   Lightbulb,
   ArrowRight,
-  Bot,
 } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { Card } from "@/components/ui/Card";
@@ -25,12 +24,6 @@ const services = [
     description:
       "Розробка додаткової функціональності під унікальні бізнес-процеси — без зайвої складності в інтерфейсі.",
     icon: Code2,
-  },
-  {
-    title: "ШІ-агенти для бізнесу",
-    href: "/services/ai-agents",
-    description: "Розробка агентів для обробки заявок, підготовки документів і роботи з базою знань. Підключення до BAS, CRM та Telegram.",
-    icon: Bot,
   },
   {
     title: "Інтеграції",
@@ -61,7 +54,7 @@ export function Services() {
       id="services"
       className="bg-white"
       eyebrow="Наші послуги"
-      title="BAS, ШІ-агенти та інтеграції для вашого бізнесу"
+      title="BAS та інтеграції для вашого бізнесу"
       description="Впроваджуємо облікові системи, програмуємо потрібні доопрацювання та автоматизуємо роботу між сервісами."
     >
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">

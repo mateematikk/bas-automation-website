@@ -13,7 +13,7 @@ export function Footer() {
               <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-navy text-sm font-bold text-white">BE</span>
               <span className="font-display text-lg font-semibold text-navy">BAS Expert</span>
             </Link>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">Автоматизація бізнесу на BAS, ШІ-агенти та інтеграції з сервісами вашої компанії.</p>
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">Автоматизація бізнесу на BAS та інтеграції з сервісами вашої компанії.</p>
           </div>
           <div>
             <p className="text-sm font-semibold text-navy">Компанія</p>
@@ -25,7 +25,6 @@ export function Footer() {
             <p className="text-sm font-semibold text-navy">Послуги</p>
             <ul className="mt-3 space-y-2">
               {services.map((item) => <li key={item.slug}><Link href={`/services/${item.slug}`} className="text-sm text-muted hover:text-accent">{item.title}</Link></li>)}
-              <li><Link href="/ru/uslugi" lang="ru" hrefLang="ru" className="text-sm text-muted hover:text-accent">Услуги на русском</Link></li>
             </ul>
           </div>
           <div>
@@ -40,7 +39,6 @@ export function Footer() {
         </div>
         <div className="mt-10 flex flex-col gap-2 border-t border-border pt-6 text-sm text-muted sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} BAS Expert. Усі права захищено.</p>
-          <p>BAS · ШІ-агенти · Інтеграції</p>
         </div>
       </Container>
     </footer>
